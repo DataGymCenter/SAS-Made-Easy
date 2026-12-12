@@ -1,0 +1,221 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample input written next to the script (the runner uploads source text only) */
+5          data _null_;
+6            file "./Olympics1.csv";
+7            put "ID,Name,Sex,Age,Height,Weight,Team,NOC,Games,Year,Season,City,Sport,Event,Medal";
+8            put "1000,Juhamatti Tapio Aaltonen,M,28,184,85,Finland,FIN,2014 Winter,2014,Winter,Sochi,Ice Hockey,Ice Hockey Men's Ice Hockey,Bronze";
+9            put "17,Paavo Johannes Aaltonen,M,32,175,64,Finland,FIN,1952 Summer,1952,Summer,Helsinki,Gymnastics,Gymnastics Men's Team All-Around,Bronze";
+10           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Individual All-Around,Bronze";
+11           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Team All-Around,Gold";
+12           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Horse Vault,Gold";
+13           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Pommelled Horse,Gold";
+14           put "20,Kjetil Andr Aamodt,M,34,176,85,Norway,NOR,2006 Winter,2006,Winter,Torino,Alpine Skiing,Alpine Skiing Men's Super G,Gold";
+15         run;
+NOTE: Writing to file './Olympics1.csv' (/tmp/work/r_03ba6cf94d8e40bd992d47497292dfb4/Olympics1.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         data _null_;
+17           file "./Olympics2.csv";
+18           put "ID,Name,Sex,Age,Height,Weight,Team,NOC,Games,Year,Season,City,Sport,Event,Medal";
+19           put "2000,Juhamatti Tapio Aaltonen,M,28,184,85,Finland,FIN,2014 Winter,2014,Winter,Sochi,Ice Hockey,Ice Hockey Men's Ice Hockey,Bronze";
+20           put "17,Paavo Johannes Aaltonen,M,32,175,64,Finland,FIN,1952 Summer,1952,Summer,Helsinki,Gymnastics,Gymnastics Men's Team All-Around,Bronze";
+21           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Individual All-Around,Bronze";
+22           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Team All-Around,Gold";
+23           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Horse Vault,Gold";
+24           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Pommelled Horse,Gold";
+25           put "20,Kjetil Andr Aamodt,M,34,176,85,Norway,NOR,2006 Winter,2006,Winter,Torino,Alpine Skiing,Alpine Skiing Men's Super G,Gold";
+26         run;
+NOTE: Writing to file './Olympics2.csv' (/tmp/work/r_03ba6cf94d8e40bd992d47497292dfb4/Olympics2.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+27         data _null_;
+28           file "./Olympics3.csv";
+29           put "ID,Name,Sex,Age,Height,Weight,Team,NOC,Games,Year,Season,City,Sport,Event,Medal";
+30           put "3000,Juhamatti Tapio Aaltonen,M,28,184,85,Finland,FIN,2014 Winter,2014,Winter,Sochi,Ice Hockey,Ice Hockey Men's Ice Hockey,Bronze";
+31           put "17,Paavo Johannes Aaltonen,M,32,175,64,Finland,FIN,1952 Summer,1952,Summer,Helsinki,Gymnastics,Gymnastics Men's Team All-Around,Bronze";
+32           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Individual All-Around,Bronze";
+33           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Team All-Around,Gold";
+34           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Horse Vault,Gold";
+35           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Pommelled Horse,Gold";
+36           put "20,Kjetil Andr Aamodt,M,34,176,85,Norway,NOR,2006 Winter,2006,Winter,Torino,Alpine Skiing,Alpine Skiing Men's Super G,Gold";
+37         run;
+NOTE: Writing to file './Olympics3.csv' (/tmp/work/r_03ba6cf94d8e40bd992d47497292dfb4/Olympics3.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38         data _null_;
+39           file "./Olympics4.csv";
+40           put "ID,Name,Sex,Age,Height,Weight,Team,NOC,Games,Year,Season,City,Sport,Event,Medal";
+41           put "4000,Juhamatti Tapio Aaltonen,M,28,184,85,Finland,FIN,2014 Winter,2014,Winter,Sochi,Ice Hockey,Ice Hockey Men's Ice Hockey,Bronze";
+42           put "17,Paavo Johannes Aaltonen,M,32,175,64,Finland,FIN,1952 Summer,1952,Summer,Helsinki,Gymnastics,Gymnastics Men's Team All-Around,Bronze";
+43           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Individual All-Around,Bronze";
+44           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Team All-Around,Gold";
+45           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Horse Vault,Gold";
+46           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Pommelled Horse,Gold";
+47           put "20,Kjetil Andr Aamodt,M,34,176,85,Norway,NOR,2006 Winter,2006,Winter,Torino,Alpine Skiing,Alpine Skiing Men's Super G,Gold";
+48         run;
+NOTE: Writing to file './Olympics4.csv' (/tmp/work/r_03ba6cf94d8e40bd992d47497292dfb4/Olympics4.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49         data _null_;
+50           file "./Olympics5.csv";
+51           put "ID,Name,Sex,Age,Height,Weight,Team,NOC,Games,Year,Season,City,Sport,Event,Medal";
+52           put "5000,Juhamatti Tapio Aaltonen,M,28,184,85,Finland,FIN,2014 Winter,2014,Winter,Sochi,Ice Hockey,Ice Hockey Men's Ice Hockey,Bronze";
+53           put "17,Paavo Johannes Aaltonen,M,32,175,64,Finland,FIN,1952 Summer,1952,Summer,Helsinki,Gymnastics,Gymnastics Men's Team All-Around,Bronze";
+54           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Individual All-Around,Bronze";
+55           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Team All-Around,Gold";
+56           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Horse Vault,Gold";
+57           put "17,Paavo Johannes Aaltonen,M,28,175,64,Finland,FIN,1948 Summer,1948,Summer,London,Gymnastics,Gymnastics Men's Pommelled Horse,Gold";
+58           put "20,Kjetil Andr Aamodt,M,34,176,85,Norway,NOR,2006 Winter,2006,Winter,Torino,Alpine Skiing,Alpine Skiing Men's Super G,Gold";
+59         run;
+NOTE: Writing to file './Olympics5.csv' (/tmp/work/r_03ba6cf94d8e40bd992d47497292dfb4/Olympics5.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         dm'log;clear;output;clear;'; * This code clears the contents of the log and output windows;
+62
+63         *---- Importing Multiple CSV Files into SAS ----;
+64         %Let wk_dir = ./;
+65
+66         * Import Multiple CSV files ;
+67         %macro import_csv (dat_csv);
+68         	proc import datafile="&wk_dir.&dat_csv..csv"
+69         	out=CSVDat dbms=csv replace;
+70         run;
+71
+72         * Combine all imported data into a single data on the go ;
+73         	proc append base=all_CSV data=CSVDat force; quit;
+74
+75         %mend;
+76         %import_csv(Olympics1);
+7 rows created in WORK.CSVDAT from ./Olympics1.csv.
+NOTE: WORK.CSVDAT data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: Appending WORK.CSVDAT to WORK.ALL_CSV.
+NOTE: BASE data set does not exist. DATA file is being copied to BASE file.
+NOTE: There were 7 observations read from the data set WORK.CSVDAT.
+NOTE: The data set WORK.ALL_CSV has 7 observations and 15 variables.
+NOTE: PROCEDURE APPEND used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+77         %import_csv(Olympics2);
+7 rows created in WORK.CSVDAT from ./Olympics2.csv.
+NOTE: WORK.CSVDAT data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: Appending WORK.CSVDAT to WORK.ALL_CSV.
+NOTE: There were 7 observations read from the data set WORK.CSVDAT.
+NOTE: 7 observations added.
+NOTE: The data set WORK.ALL_CSV has 14 observations and 15 variables.
+NOTE: PROCEDURE APPEND used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78         %import_csv(Olympics3);
+7 rows created in WORK.CSVDAT from ./Olympics3.csv.
+NOTE: WORK.CSVDAT data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: Appending WORK.CSVDAT to WORK.ALL_CSV.
+NOTE: There were 7 observations read from the data set WORK.CSVDAT.
+NOTE: 7 observations added.
+NOTE: The data set WORK.ALL_CSV has 21 observations and 15 variables.
+NOTE: PROCEDURE APPEND used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+79         %import_csv(Olympics4);
+7 rows created in WORK.CSVDAT from ./Olympics4.csv.
+NOTE: WORK.CSVDAT data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: Appending WORK.CSVDAT to WORK.ALL_CSV.
+NOTE: There were 7 observations read from the data set WORK.CSVDAT.
+NOTE: 7 observations added.
+NOTE: The data set WORK.ALL_CSV has 28 observations and 15 variables.
+NOTE: PROCEDURE APPEND used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+80         %import_csv(Olympics5);
+7 rows created in WORK.CSVDAT from ./Olympics5.csv.
+NOTE: WORK.CSVDAT data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: Appending WORK.CSVDAT to WORK.ALL_CSV.
+NOTE: There were 7 observations read from the data set WORK.CSVDAT.
+NOTE: 7 observations added.
+NOTE: The data set WORK.ALL_CSV has 35 observations and 15 variables.
+NOTE: PROCEDURE APPEND used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+81
+82         proc print data=all_CSV; run;
+
+NOTE: There were 35 observations read from the data set WORK.ALL_CSV.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83         /* Print data. If data your is large, you may need to print only a few rows. In that case, use (obs=N), where N is the number of observations you want to print
+84         E.g., (obs=10) prints out the first 10 observations */;
+85         proc print data=all_CSV (obs=10); run; * prints out the first 10 observations ;
+
+NOTE: There were 10 observations read from the data set WORK.ALL_CSV.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+86         proc contents data=all_CSV varnum; run; * Basic checks for data type etc., similar to 'str(all_CSV)', 'glimpse(all_CSV)' in R;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_multiple_csv_files",
+  "source_file": "MultipleCSVFiles.sas",
+  "source_blob_sha": "67f4f30b741e6e045b97899deef624304bbff0c3",
+  "source_commit": "e8415c0f934a7a0a405a4550a230b7b3de134e38",
+  "notes": "import_csv macro run unmodified over five Olympics CSVs; only the wk_dir path was changed to ./ and the autoexec writes 7-row samples of each file."
+}

@@ -1,0 +1,156 @@
+                                                   The Jenner System             16:14 Saturday, December 12, 2026     1
+
+       Obs     ID     Name                        Sex    Age    Height    Weight    Team       NOC    Games
+
+         1    1000    Juhamatti Tapio Aaltonen     M      28      184       85      Finland    FIN    2014 Winter
+         2      17    Paavo Johannes Aaltonen      M      32      175       64      Finland    FIN    1952 Summer
+         3      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         4      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         5      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         6      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         7      20    Kjetil Andr Aamodt           M      34      176       85      Norway     NOR    2006 Winter
+         8    2000    Juhamatti Tapio Aaltonen     M      28      184       85      Finland    FIN    2014 Winter
+         9      17    Paavo Johannes Aaltonen      M      32      175       64      Finland    FIN    1952 Summer
+        10      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        11      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        12      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        13      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        14      20    Kjetil Andr Aamodt           M      34      176       85      Norway     NOR    2006 Winter
+        15    3000    Juhamatti Tapio Aaltonen     M      28      184       85      Finland    FIN    2014 Winter
+        16      17    Paavo Johannes Aaltonen      M      32      175       64      Finland    FIN    1952 Summer
+        17      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        18      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        19      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        20      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        21      20    Kjetil Andr Aamodt           M      34      176       85      Norway     NOR    2006 Winter
+        22    4000    Juhamatti Tapio Aaltonen     M      28      184       85      Finland    FIN    2014 Winter
+        23      17    Paavo Johannes Aaltonen      M      32      175       64      Finland    FIN    1952 Summer
+        24      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        25      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        26      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        27      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        28      20    Kjetil Andr Aamodt           M      34      176       85      Norway     NOR    2006 Winter
+        29    5000    Juhamatti Tapio Aaltonen     M      28      184       85      Finland    FIN    2014 Winter
+        30      17    Paavo Johannes Aaltonen      M      32      175       64      Finland    FIN    1952 Summer
+        31      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        32      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        33      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        34      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+        35      20    Kjetil Andr Aamodt           M      34      176       85      Norway     NOR    2006 Winter
+
+       Obs    Year    Season    City        Sport            Event                                     Medal
+
+         1    2014    Winter    Sochi       Ice Hockey       Ice Hockey Men's Ice Hockey               Bronze
+         2    1952    Summer    Helsinki    Gymnastics       Gymnastics Men's Team All-Around          Bronze
+         3    1948    Summer    London      Gymnastics       Gymnastics Men's Individual All-Around    Bronze
+         4    1948    Summer    London      Gymnastics       Gymnastics Men's Team All-Around          Gold
+         5    1948    Summer    London      Gymnastics       Gymnastics Men's Horse Vault              Gold
+         6    1948    Summer    London      Gymnastics       Gymnastics Men's Pommelled Horse          Gold
+         7    2006    Winter    Torino      Alpine Skiing    Alpine Skiing Men's Super G               Gold
+         8    2014    Winter    Sochi       Ice Hockey       Ice Hockey Men's Ice Hockey               Bronze
+         9    1952    Summer    Helsinki    Gymnastics       Gymnastics Men's Team All-Around          Bronze
+        10    1948    Summer    London      Gymnastics       Gymnastics Men's Individual All-Around    Bronze
+        11    1948    Summer    London      Gymnastics       Gymnastics Men's Team All-Around          Gold
+        12    1948    Summer    London      Gymnastics       Gymnastics Men's Horse Vault              Gold
+        13    1948    Summer    London      Gymnastics       Gymnastics Men's Pommelled Horse          Gold
+        14    2006    Winter    Torino      Alpine Skiing    Alpine Skiing Men's Super G               Gold
+        15    2014    Winter    Sochi       Ice Hockey       Ice Hockey Men's Ice Hockey               Bronze
+        16    1952    Summer    Helsinki    Gymnastics       Gymnastics Men's Team All-Around          Bronze
+        17    1948    Summer    London      Gymnastics       Gymnastics Men's Individual All-Around    Bronze
+        18    1948    Summer    London      Gymnastics       Gymnastics Men's Team All-Around          Gold
+        19    1948    Summer    London      Gymnastics       Gymnastics Men's Horse Vault              Gold
+        20    1948    Summer    London      Gymnastics       Gymnastics Men's Pommelled Horse          Gold
+        21    2006    Winter    Torino      Alpine Skiing    Alpine Skiing Men's Super G               Gold
+        22    2014    Winter    Sochi       Ice Hockey       Ice Hockey Men's Ice Hockey               Bronze
+        23    1952    Summer    Helsinki    Gymnastics       Gymnastics Men's Team All-Around          Bronze
+        24    1948    Summer    London      Gymnastics       Gymnastics Men's Individual All-Around    Bronze
+        25    1948    Summer    London      Gymnastics       Gymnastics Men's Team All-Around          Gold
+        26    1948    Summer    London      Gymnastics       Gymnastics Men's Horse Vault              Gold
+        27    1948    Summer    London      Gymnastics       Gymnastics Men's Pommelled Horse          Gold
+        28    2006    Winter    Torino      Alpine Skiing    Alpine Skiing Men's Super G               Gold
+        29    2014    Winter    Sochi       Ice Hockey       Ice Hockey Men's Ice Hockey               Bronze
+        30    1952    Summer    Helsinki    Gymnastics       Gymnastics Men's Team All-Around          Bronze
+        31    1948    Summer    London      Gymnastics       Gymnastics Men's Individual All-Around    Bronze
+        32    1948    Summer    London      Gymnastics       Gymnastics Men's Team All-Around          Gold
+        33    1948    Summer    London      Gymnastics       Gymnastics Men's Horse Vault              Gold
+        34    1948    Summer    London      Gymnastics       Gymnastics Men's Pommelled Horse          Gold
+        35    2006    Winter    Torino      Alpine Skiing    Alpine Skiing Men's Super G               Gold
+
+
+                                                   The Jenner System             16:14 Saturday, December 12, 2026     2
+
+       Obs     ID     Name                        Sex    Age    Height    Weight    Team       NOC    Games
+
+         1    1000    Juhamatti Tapio Aaltonen     M      28      184       85      Finland    FIN    2014 Winter
+         2      17    Paavo Johannes Aaltonen      M      32      175       64      Finland    FIN    1952 Summer
+         3      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         4      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         5      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         6      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+         7      20    Kjetil Andr Aamodt           M      34      176       85      Norway     NOR    2006 Winter
+         8    2000    Juhamatti Tapio Aaltonen     M      28      184       85      Finland    FIN    2014 Winter
+         9      17    Paavo Johannes Aaltonen      M      32      175       64      Finland    FIN    1952 Summer
+        10      17    Paavo Johannes Aaltonen      M      28      175       64      Finland    FIN    1948 Summer
+
+       Obs    Year    Season    City        Sport            Event                                     Medal
+
+         1    2014    Winter    Sochi       Ice Hockey       Ice Hockey Men's Ice Hockey               Bronze
+         2    1952    Summer    Helsinki    Gymnastics       Gymnastics Men's Team All-Around          Bronze
+         3    1948    Summer    London      Gymnastics       Gymnastics Men's Individual All-Around    Bronze
+         4    1948    Summer    London      Gymnastics       Gymnastics Men's Team All-Around          Gold
+         5    1948    Summer    London      Gymnastics       Gymnastics Men's Horse Vault              Gold
+         6    1948    Summer    London      Gymnastics       Gymnastics Men's Pommelled Horse          Gold
+         7    2006    Winter    Torino      Alpine Skiing    Alpine Skiing Men's Super G               Gold
+         8    2014    Winter    Sochi       Ice Hockey       Ice Hockey Men's Ice Hockey               Bronze
+         9    1952    Summer    Helsinki    Gymnastics       Gymnastics Men's Team All-Around          Bronze
+        10    1948    Summer    London      Gymnastics       Gymnastics Men's Individual All-Around    Bronze
+
+
+                                                   The Jenner System             16:14 Saturday, December 12, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.ALL_CSV           Observations          35
+                         Member Type          DATA                   Variables             15
+                         Engine               PARQUET                Indexes               0
+                         Created              12/12/2026 16:14:47    Observation Length    160
+                         Last Modified        12/12/2026 16:14:47    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  16384
+Max Obs per Page    102
+Filename            /tmp/work/r_03ba6cf94d8e40bd992d47497292dfb4/work/0a049ce4-55e8-4840-b0c0-29645835b6b0/all_csv.parqu
+                    et
+Release Created     1.5.139
+Host Created        LINUX
+Inode Number        15815575
+Access Permission   rw-r--r--
+File Size (bytes)   12191
+
+
+                                              Variables in Creation Order
+
+                                   #    Variable    Type    Len    Format    Informat
+
+                                   1    ID          Num       8              BEST32.
+                                   2    Name        Char     24    $24.      $24.
+                                   3    Sex         Char      1    $1.       $1.
+                                   4    Age         Num       8              BEST32.
+                                   5    Height      Num       8              BEST32.
+                                   6    Weight      Num       8              BEST32.
+                                   7    Team        Char      7    $7.       $7.
+                                   8    NOC         Char      3    $3.       $3.
+                                   9    Games       Char     11    $11.      $11.
+                                  10    Year        Num       8              BEST32.
+                                  11    Season      Char      6    $6.       $6.
+                                  12    City        Char      8    $8.       $8.
+                                  13    Sport       Char     13    $13.      $13.
+                                  14    Event       Char     38    $38.      $38.
+                                  15    Medal       Char      6    $6.       $6.
+
