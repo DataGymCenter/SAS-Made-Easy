@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-12T16:20:00Z",
+  "_captured_run_id": "r_03ba6cf94d8e40bd992d47497292dfb4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "7 rows created in WORK.CSVDAT from ./Olympics1.csv.",
+    "7 rows created in WORK.CSVDAT from ./Olympics5.csv.",
+    "NOTE: There were 35 observations read from the data set WORK.ALL_CSV."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
